@@ -1,0 +1,36 @@
+# make docs
+PROJECT_NAME           = xsens_mvn_client
+PROJECT_BRIEF          = "C++ library that hears the network stream of Xsens MVN"
+OUTPUT_DIRECTORY       = build/docs
+INPUT                  = README.md \
+                         include \
+                         src \
+                         examples
+RECURSIVE              = YES
+FILE_PATTERNS          = *.hpp *.cpp *.md
+MARKDOWN_ID_STYLE      = GITHUB
+USE_MDFILE_AS_MAINPAGE = README.md
+FULL_PATH_NAMES        = YES
+STRIP_FROM_PATH        = .
+STRIP_FROM_INC_PATH    = include
+
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+HTML_COLORSTYLE        = TOGGLE
+HTML_DYNAMIC_SECTIONS  = YES
+SOURCE_BROWSER         = YES
+
+EXTRACT_ALL            = NO
+EXTRACT_ANON_NSPACES   = YES
+EXTRACT_STATIC         = YES
+JAVADOC_AUTOBRIEF      = YES
+WARN_IF_UNDOCUMENTED   = NO
+WARN_NO_PARAMDOC       = YES
+QUIET                  = YES
+
+HAVE_DOT               = YES
+DOT_IMAGE_FORMAT       = svg
+CLASS_GRAPH            = YES
+COLLABORATION_GRAPH    = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = NO

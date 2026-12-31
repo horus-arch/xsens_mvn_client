@@ -1,0 +1,22 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+# Only the unit tests: the others need MVN.
+
+jobs:
+  test:
+    name: make ${{ matrix.command }}
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        command: [test, sanitize-address, sanitize-thread]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y libasio-dev libgtest-dev
+      - run: make ${{ matrix.command }}

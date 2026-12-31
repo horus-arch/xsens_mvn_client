@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>xsens_mvn_client</name>
+  <version>0.0.1</version>
+  <description>
+    C++ library for the Xsens motion capture suit: it hears the network stream of MVN and gives the segments
+    of the body, the joint angles, the center of mass and the sensors of the suit. It does not need ROS.
+  </description>
+  <maintainer email="diogo.roseira.sil@gmail.com">DRSCODEX</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>cmake</buildtool_depend>
+  <build_depend>asio</build_depend>
+  <test_depend>gtest</test_depend>
+
+  <export>
+    <build_type>cmake</build_type>
+  </export>
+</package>
